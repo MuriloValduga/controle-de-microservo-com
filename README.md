@@ -6,14 +6,16 @@ Docente: Amanda Paul Dull
 
 Esse repositório serve de exemplo para a entrega de atividades da matéria de IoT.
 
-[![Simular no Tinkercad] https://www.tinkercad.com/things/f8RoRCb4udY-exercicio-em-sala-ligar-led
+[![Simular no Tinkercad] https://www.tinkercad.com/things/8FQ7EtgwIbk-sizzling-rottis-sango
 
-## Enunciado: Vamos ligar o LED!
+## Enunciado: Prática: Controle de Microservo com Potenciômetro
 
-O projeto vai utilizar um botão como entrada para controlar um LED como saída. Ao pressionar o botão, o Arduino altera o estado do LED — cada clique liga ou desliga, funcionando como um interruptor eletrônico.
+O projeto consiste no controle da posição de um servo motor por meio de um potenciômetro.
 
-- O Arduino lê o estado do botão pelo **pino 7**
-- Controla o LED pelo **pino 10**
+- O potenciômetro é utilizado para definir a posição desejada;
+- O Arduino lê o valor do potenciômetro pela entrada analógica A0;
+- O servo motor recebe um sinal do Arduino para ajustar sua posição;
+- A alimentação dos componentes é fornecida pelos pinos 5V e GND do Arduino.
 
 ## Materiais necessários
 
@@ -22,9 +24,7 @@ O projeto vai utilizar um botão como entrada para controlar um LED como saída.
 | 1 | Placa Arduino UNO |
 | 1 | Cabo USB |
 | 1 | Protoboard |
-| 1 | Resistor de 200 Ω ou 220 Ω |
-| 1 | Resistor de 10 kΩ |
-| 1 | Botão tipo push button |
-| 1 | LED vermelho difuso de 5 mm |
+| 1 | Potenciômetro|
+| 1 | Servo motor|
 | — | Fios de jumper macho-macho |
 
